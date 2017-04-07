@@ -1,1 +1,1 @@
-Discussion of current options for Mission Planner
+Discussion of current options for Mission Planner. See https://github.com/OpenDroneMap/WebODM/issues/6
